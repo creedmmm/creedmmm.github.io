@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f8f9fa">
+  <title>Chuanguo Ma — Engineer at Baidu</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; --ink: #13233a; --blue: #1c50b5; --paper: #f8f9fa; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: system-ui, sans-serif; }
+    main {
+      width: min(81%, 1120px); margin: auto; min-height: 100vh; min-height: 100svh;
+      padding-block: 56px; display: grid; grid-template-columns: 59% 41%; align-items: center;
+    }
+    h1 {
+      margin: 0; font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+      font-weight: 400; font-size: clamp(3rem, 6.25vw, 5.6rem); line-height: 1.1; letter-spacing: -.052em;
+    }
+    p { font-size: clamp(1.18rem, 1.65vw, 1.5rem); margin: 1rem 0 2.7rem; color: #43536a; }
+    a {
+      display: inline-flex; align-items: center; gap: .65rem; padding-block: .6em;
+      color: var(--blue); font-size: clamp(1rem, 1.25vw, 1.15rem); text-decoration: none;
+      border-bottom: 1px solid #b2c6e9;
+    }
+    a:hover, a:focus-visible { border-color: currentColor; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 6px; }
+    .layers { width: 100%; height: auto; overflow: visible; }
+    @media (max-width: 760px) {
+      main { width: 84%; grid-template-columns: 100%; align-content: center; gap: 2rem; }
+      .layers { grid-row: 1; width: min(62%, 240px); margin-left: -4%; }
+      h1 { font-size: clamp(2.4rem, 11.6vw, 4.5rem); }
+      p { margin: .7rem 0 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section aria-labelledby="name">
+      <h1 id="name">Chuanguo Ma</h1>
+      <p>Engineer at Baidu</p>
+      <a href="mailto:machuanguo@baidu.com">
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+          <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+          <path d="m3 6 9 7 9-7"/>
+        </svg>
+        machuanguo@baidu.com
+      </a>
+    </section>
+    <svg class="layers" viewBox="0 0 440 400" aria-hidden="true" fill="none" stroke-linejoin="round">
+      <defs>
+        <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#f4f9ff"/><stop offset="1" stop-color="#c1d9ff"/>
+        </linearGradient>
+        <pattern id="mesh" width="44" height="22" patternUnits="userSpaceOnUse">
+          <path d="M0 0 44 22M44 0 0 22" stroke="#6998e1" stroke-width=".7" opacity=".65"/>
+        </pattern>
+        <g id="plane">
+          <path d="M44 110 220 22 396 110 220 198Z" fill="url(#tint)" fill-opacity=".82" stroke="#346acd" stroke-width="1.3"/>
+          <path d="M44 110 220 22 396 110 220 198Z" fill="url(#mesh)"/>
+        </g>
+        <g id="node">
+          <circle r="8" fill="#f8f9fa" stroke="#225cc5" stroke-width="1.5"/>
+          <circle r="4.2" fill="#225cc5"/>
+        </g>
+      </defs>
+      <g stroke="#9cb8e2" stroke-dasharray="4 6">
+        <path d="M44 110V290M396 110V290M220 22V202M220 198V378"/>
+      </g>
+      <use href="#plane" y="180"/>
+      <path d="M132 290 220 334 308 290" stroke="#225cc5" stroke-width="2.5"/>
+      <use href="#node" x="220" y="334"/>
+      <use href="#plane" y="90"/>
+      <path d="M132 290V200L220 156 308 200V290" stroke="#225cc5" stroke-width="2.5"/>
+      <use href="#node" x="132" y="290"/><use href="#node" x="308" y="290"/>
+      <use href="#node" x="132" y="200"/><use href="#node" x="308" y="200"/>
+      <use href="#plane"/>
+      <path d="M132 110 220 66 308 110 220 154Z M220 154V244" stroke="#225cc5" stroke-width="2.5"/>
+      <use href="#node" x="132" y="110"/><use href="#node" x="308" y="110"/>
+      <use href="#node" x="220" y="66"/><use href="#node" x="220" y="154"/><use href="#node" x="220" y="244"/>
+    </svg>
+  </main>
+</body>
+</html>
